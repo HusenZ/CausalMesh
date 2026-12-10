@@ -1,0 +1,26 @@
+[package]
+name = "causalmesh-cli"
+description = "Command-line interface for CausalMesh peers"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+
+[[bin]]
+name = "causalmesh"
+path = "src/main.rs"
+
+[dependencies]
+causalmesh-core = { path = "../causalmesh-core" }
+clap = { version = "4", features = ["derive", "env"] }
+anyhow = "1"
+serde = "1"
+serde_json = "1"
+
+[dev-dependencies]
+tempfile = "3"
+serde = "1"
+serde_json = "1"
+
+[lints]
+workspace = true
